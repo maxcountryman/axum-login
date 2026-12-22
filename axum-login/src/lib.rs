@@ -460,7 +460,6 @@
 
 pub use axum;
 pub use backend::{AuthUser, AuthnBackend, AuthzBackend, UserId};
-#[doc(hidden)]
 pub use service::{AuthManager, AuthManagerLayer, AuthManagerLayerBuilder};
 pub use session::{AuthSession, Error};
 pub use tower_sessions;
